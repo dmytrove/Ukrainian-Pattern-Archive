@@ -1,0 +1,219 @@
+{
+  "metadata": {
+    "title": "Ukrainian Pattern Archive",
+    "description": "Digital Preservation & Analysis Tool for traditional Ukrainian embroidery patterns"
+  },
+  "tabs": {
+    "pages": "Pages",
+    "matrix": "Matrix",
+    "patterns": "Patterns",
+    "regions": "Regions",
+    "library": "Library",
+    "settings": "Settings",
+    "knowledge": "Knowledge",
+    "about": "About",
+    "sources": "Sources"
+  },
+  "settings": {
+    "title": "Application Settings",
+    "description": "Configure your vyshyvanka pattern processor preferences",
+    "ai": {
+      "title": "AI Pattern Naming",
+      "enableLabel": "Enable AI naming suggestions",
+      "autoApplyLabel": "Auto-apply AI suggestions",
+      "autoApplyDescription": "When enabled, the primary AI suggestion will be applied automatically. When disabled, you'll be shown a selection dialog.",
+      "apiKeyLabel": "OpenAI API Key",
+      "apiKeyPlaceholder": "sk-...",
+      "apiKeyDescription": "Your API key is stored locally and used for AI pattern naming",
+      "promptTemplateLabel": "AI Prompt Template",
+      "promptTemplateDescription": "Customize the prompt sent to AI. Use {currentName} and {dimensions} as placeholders."
+    },
+    "export": {
+      "title": "Export Settings",
+      "formatLabel": "Default export format",
+      "cellWidthLabel": "Pattern sheet cell width (cells)",
+      "cellWidthDescription": "Number of cells to show in pattern sheet horizontal repetition",
+      "confidenceThresholdLabel": "Minimal pattern confidence threshold (%)",
+      "confidenceThresholdDescription": "Minimum similarity percentage to accept a minimal pattern (50-100%). Low confidence patterns will be retried with different approaches."
+    },
+    "actions": {
+      "resetToDefaults": "Reset to Defaults",
+      "saveSettings": "Save Settings"
+    }
+  },
+  "about": {
+    "title": "About Vyshyvanka Processor",
+    "subtitle": "Traditional Ukrainian Embroidery Pattern Analyzer",
+    "description": "This application is designed to help preserve and analyze traditional Ukrainian embroidery patterns (vyshyvanka) by converting them into digital matrix formats suitable for reproduction and study.",
+    "features": {
+      "title": "Features",
+      "imageProcessing": "Advanced image processing for pattern extraction",
+      "colorPalettes": "Multiple color palette support for traditional color schemes",
+      "patternDetection": "Automatic pattern detection and segmentation",
+      "regionEditor": "Visual region editor for pattern isolation",
+      "aiNaming": "AI-powered Ukrainian pattern naming",
+      "multipleFormats": "Export to multiple formats (CSV, JSON, PNG)",
+      "patternLibrary": "Build and manage your pattern library"
+    },
+    "technology": {
+      "title": "Technology Stack",
+      "nextjs": "Built with Next.js 15 and React 19",
+      "typescript": "TypeScript for type safety",
+      "tailwind": "Tailwind CSS for styling",
+      "webWorkers": "Web Workers for performance",
+      "canvas": "Canvas API for rendering",
+      "openai": "OpenAI integration for pattern naming"
+    },
+    "cultural": {
+      "title": "Cultural Context",
+      "description": "Ukrainian embroidery (vyshyvanka) is an integral part of Ukrainian cultural heritage. Each pattern carries deep symbolic meaning and regional significance.",
+      "regions": {
+        "title": "Regional Styles",
+        "hutsul": "Hutsul - Geometric patterns from the Carpathian Mountains",
+        "podillya": "Podillya - Intricate floral and vine motifs",
+        "poltava": "Poltava - White-on-white embroidery with subtle textures",
+        "bukovyna": "Bukovyna - Rich, multicolored geometric designs",
+        "volyn": "Volyn - Red and black patterns with ancient symbols",
+        "polissya": "Polissya - Simple, archaic geometric patterns"
+      }
+    },
+    "symbols": {
+      "title": "Common Symbols",
+      "beregynya": "Beregynya (Берегиня) - The guardian goddess, protector of home",
+      "treeOfLife": "Tree of Life (Дерево життя) - Symbol of family and continuity",
+      "star": "Star (Зірка) - Guidance and divine protection",
+      "cross": "Cross (Хрест) - Ancient solar symbol, protection",
+      "diamond": "Diamond (Ромб) - Fertility and abundance",
+      "rooster": "Rooster (Півень) - Herald of dawn, vigilance"
+    },
+    "usage": {
+      "title": "How to Use",
+      "step1": "Upload or select a page containing embroidery patterns",
+      "step2": "Adjust grid settings to match the pattern structure",
+      "step3": "Use the region editor to isolate individual patterns",
+      "step4": "Process patterns to extract color matrices",
+      "step5": "Review and name patterns using AI suggestions",
+      "step6": "Export patterns in your preferred format"
+    },
+    "credits": {
+      "title": "Credits & Sources",
+      "description": "Pattern sources from historical Ukrainian embroidery collections",
+      "preservation": "Dedicated to the preservation of Ukrainian cultural heritage"
+    }
+  },
+  "sources": {
+    "title": "Pattern Sources",
+    "description": "Historical collection of Ukrainian embroidery patterns",
+    "imageSource": "Image Source",
+    "patternHeight": "Pattern Height",
+    "pageType": "Page Type",
+    "loading": "Loading sources..."
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "add": "Add",
+    "export": "Export",
+    "import": "Import",
+    "download": "Download",
+    "upload": "Upload",
+    "process": "Process",
+    "processing": "Processing...",
+    "select": "Select",
+    "selected": "Selected",
+    "all": "All",
+    "none": "None",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "view": "View",
+    "close": "Close",
+    "apply": "Apply",
+    "reset": "Reset",
+    "clear": "Clear",
+    "confirm": "Confirm",
+    "width": "Width",
+    "height": "Height",
+    "color": "Color",
+    "colors": "Colors",
+    "pattern": "Pattern",
+    "patterns": "Patterns",
+    "page": "Page",
+    "pages": "Pages",
+    "settings": "Settings",
+    "help": "Help",
+    "about": "About",
+    "language": "Language"
+  },
+  "patterns": {
+    "detected": "Detected Patterns",
+    "library": "Pattern Library",
+    "edit": "Edit Pattern",
+    "name": "Pattern Name",
+    "dimensions": "Dimensions",
+    "colorCount": "Color Count",
+    "addToLibrary": "Add to Library",
+    "removeFromLibrary": "Remove from Library",
+    "exportPattern": "Export Pattern",
+    "generateName": "Generate Name with AI",
+    "noPatterns": "No patterns detected yet",
+    "processFirst": "Process an image first to detect patterns"
+  },
+  "matrix": {
+    "preview": "Matrix Preview",
+    "showGrid": "Show Grid Lines",
+    "cellSize": "Cell Size",
+    "zoom": "Zoom",
+    "exportMatrix": "Export Matrix",
+    "colorMapping": "Color Mapping"
+  },
+  "upload": {
+    "dragDrop": "Drag and drop an image here",
+    "or": "or",
+    "browse": "Browse Files",
+    "selectImage": "Select Image",
+    "supportedFormats": "Supported formats: JPG, PNG, GIF"
+  },
+  "grid": {
+    "settings": "Grid Settings",
+    "width": "Grid Width",
+    "height": "Grid Height",
+    "showLines": "Show Grid Lines",
+    "lineColor": "Line Color",
+    "lineWidth": "Line Width",
+    "autoDetect": "Auto-detect Grid"
+  },
+  "palette": {
+    "select": "Select Palette",
+    "basic": "Basic",
+    "traditional": "Traditional",
+    "custom": "Custom",
+    "addColor": "Add Color",
+    "removeColor": "Remove Color",
+    "colorName": "Color Name",
+    "colorHex": "Hex Value",
+    "colorSymbol": "Symbol"
+  },
+  "regions": {
+    "editor": "Region Editor",
+    "draw": "Draw Region",
+    "select": "Select Region",
+    "delete": "Delete Region",
+    "clear": "Clear All",
+    "merge": "Merge Regions",
+    "split": "Split Region",
+    "isolate": "Isolate Pattern"
+  },
+  "performance": {
+    "monitor": "Performance Monitor",
+    "fps": "FPS",
+    "memory": "Memory Usage",
+    "renderTime": "Render Time",
+    "processingTime": "Processing Time"
+  }
+}

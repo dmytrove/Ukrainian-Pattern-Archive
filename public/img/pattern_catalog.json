@@ -1,0 +1,602 @@
+[
+  {
+    "original_filename": "2_Page_15_Image_0001.jpg",
+    "new_filename": "Page_001_Bands_Height_1-4.jpg",
+    "page": 1,
+    "type": "Bands",
+    "class": "Height 1-4",
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_16_Image_0001.jpg",
+    "new_filename": "Page_002_Bands_Height_5-6.jpg",
+    "page": 2,
+    "type": "Bands",
+    "class": "Height 5-6",
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_17_Image_0001.jpg",
+    "new_filename": "Page_003_Bands_Height_7-8.jpg",
+    "page": 3,
+    "type": "Bands",
+    "class": "Height 7-8",
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_18_Image_0001.jpg",
+    "new_filename": "Page_004_Bands_Height_9-10.jpg",
+    "page": 4,
+    "type": "Bands",
+    "class": "Height 9-10",
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_19_Image_0001.jpg",
+    "new_filename": "Page_005_Bands_Height_11-12.jpg",
+    "page": 5,
+    "type": "Bands",
+    "class": "Height 11-12",
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_20_Image_0001.jpg",
+    "new_filename": "Page_006_Bands_Height_13.jpg",
+    "page": 6,
+    "type": "Bands",
+    "class": "Height 13",
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_21_Image_0001.jpg",
+    "new_filename": "Page_007_Bands_Height_14.jpg",
+    "page": 7,
+    "type": "Bands",
+    "class": "Height 14",
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_22_Image_0001.jpg",
+    "new_filename": "Page_008_Bands_Height_15-16.jpg",
+    "page": 8,
+    "type": "Bands",
+    "class": "Height 15-16",
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_23_Image_0001.jpg",
+    "new_filename": "Page_009_Bands_Height_17-18.jpg",
+    "page": 9,
+    "type": "Bands",
+    "class": "Height 17-18",
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_24_Image_0001.jpg",
+    "new_filename": "Page_010_Bands_Height_19.jpg",
+    "page": 10,
+    "type": "Bands",
+    "class": "Height 19",
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_25_Image_0001.jpg",
+    "new_filename": "Page_011_Bands_Height_20.jpg",
+    "page": 11,
+    "type": "Bands",
+    "class": "Height 20",
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_26_Image_0001.jpg",
+    "new_filename": "Page_012_Bands_Height_21.jpg",
+    "page": 12,
+    "type": "Bands",
+    "class": "Height 21",
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_27_Image_0001.jpg",
+    "new_filename": "Page_013_Bands_Height_21.jpg",
+    "page": 13,
+    "type": "Bands",
+    "class": "Height 21",
+    "toc_entry": false
+  },
+  {
+    "original_filename": "2_Page_28_Image_0001.jpg",
+    "new_filename": "Page_014_Bands_Height_22.jpg",
+    "page": 14,
+    "type": "Bands",
+    "class": "Height 22",
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_29_Image_0001.jpg",
+    "new_filename": "Page_015_Bands_Height_23.jpg",
+    "page": 15,
+    "type": "Bands",
+    "class": "Height 23",
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_30_Image_0001.jpg",
+    "new_filename": "Page_016_Bands_Height_23.jpg",
+    "page": 16,
+    "type": "Bands",
+    "class": "Height 23",
+    "toc_entry": false
+  },
+  {
+    "original_filename": "2_Page_31_Image_0001.jpg",
+    "new_filename": "Page_017_Bands_Height_23.jpg",
+    "page": 17,
+    "type": "Bands",
+    "class": "Height 23",
+    "toc_entry": false
+  },
+  {
+    "original_filename": "2_Page_32_Image_0001.jpg",
+    "new_filename": "Page_018_Bands_Height_24.jpg",
+    "page": 18,
+    "type": "Bands",
+    "class": "Height 24",
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_33_Image_0001.jpg",
+    "new_filename": "Page_019_Bands_Height_25.jpg",
+    "page": 19,
+    "type": "Bands",
+    "class": "Height 25",
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_34_Image_0001.jpg",
+    "new_filename": "Page_020_Bands_Height_26.jpg",
+    "page": 20,
+    "type": "Bands",
+    "class": "Height 26",
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_35_Image_0001.jpg",
+    "new_filename": "Page_021_Bands_Height_27.jpg",
+    "page": 21,
+    "type": "Bands",
+    "class": "Height 27",
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_36_Image_0001.jpg",
+    "new_filename": "Page_022_Bands_Height_28.jpg",
+    "page": 22,
+    "type": "Bands",
+    "class": "Height 28",
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_37_Image_0001.jpg",
+    "new_filename": "Page_023_Bands_Height_29.jpg",
+    "page": 23,
+    "type": "Bands",
+    "class": "Height 29",
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_38_Image_0001.jpg",
+    "new_filename": "Page_024_Bands_Height_30.jpg",
+    "page": 24,
+    "type": "Bands",
+    "class": "Height 30",
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_39_Image_0001.jpg",
+    "new_filename": "Page_025_Bands_Height_30.jpg",
+    "page": 25,
+    "type": "Bands",
+    "class": "Height 30",
+    "toc_entry": false
+  },
+  {
+    "original_filename": "2_Page_40_Image_0001.jpg",
+    "new_filename": "Page_026_Bands_Height_31.jpg",
+    "page": 26,
+    "type": "Bands",
+    "class": "Height 31",
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_41_Image_0001.jpg",
+    "new_filename": "Page_027_Bands_Height_31.jpg",
+    "page": 27,
+    "type": "Bands",
+    "class": "Height 31",
+    "toc_entry": false
+  },
+  {
+    "original_filename": "2_Page_42_Image_0001.jpg",
+    "new_filename": "Page_028_Bands_Height_31.jpg",
+    "page": 28,
+    "type": "Bands",
+    "class": "Height 31",
+    "toc_entry": false
+  },
+  {
+    "original_filename": "2_Page_43_Image_0001.jpg",
+    "new_filename": "Page_029_Bands_Height_32.jpg",
+    "page": 29,
+    "type": "Bands",
+    "class": "Height 32",
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_44_Image_0001.jpg",
+    "new_filename": "Page_030_Bands_Height_32.jpg",
+    "page": 30,
+    "type": "Bands",
+    "class": "Height 32",
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_45_Image_0001.jpg",
+    "new_filename": "Page_031_Bands_Height_33.jpg",
+    "page": 31,
+    "type": "Bands",
+    "class": "Height 33",
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_46_Image_0001.jpg",
+    "new_filename": "Page_032_Bands_Height_35.jpg",
+    "page": 32,
+    "type": "Bands",
+    "class": "Height 35",
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_47_Image_0001.jpg",
+    "new_filename": "Page_033_Bands_Height_35.jpg",
+    "page": 33,
+    "type": "Bands",
+    "class": "Height 35",
+    "toc_entry": false
+  },
+  {
+    "original_filename": "2_Page_48_Image_0001.jpg",
+    "new_filename": "Page_034_Bands_Height_36.jpg",
+    "page": 34,
+    "type": "Bands",
+    "class": "Height 36",
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_49_Image_0001.jpg",
+    "new_filename": "Page_035_Bands_Height_38.jpg",
+    "page": 35,
+    "type": "Bands",
+    "class": "Height 38",
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_50_Image_0001.jpg",
+    "new_filename": "Page_036_Bands_Height_39.jpg",
+    "page": 36,
+    "type": "Bands",
+    "class": "Height 39",
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_51_Image_0001.jpg",
+    "new_filename": "Page_037_Bands_Height_39.jpg",
+    "page": 37,
+    "type": "Bands",
+    "class": "Height 39",
+    "toc_entry": false
+  },
+  {
+    "original_filename": "2_Page_52_Image_0001.jpg",
+    "new_filename": "Page_038_Bands_Height_40.jpg",
+    "page": 38,
+    "type": "Bands",
+    "class": "Height 40",
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_53_Image_0001.jpg",
+    "new_filename": "Page_039_Bands_Height_41.jpg",
+    "page": 39,
+    "type": "Bands",
+    "class": "Height 41",
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_54_Image_0001.jpg",
+    "new_filename": "Page_040_Bands_Height_43.jpg",
+    "page": 40,
+    "type": "Bands",
+    "class": "Height 43",
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_55_Image_0001.jpg",
+    "new_filename": "Page_041_Bands_Height_43.jpg",
+    "page": 41,
+    "type": "Bands",
+    "class": "Height 43",
+    "toc_entry": false
+  },
+  {
+    "original_filename": "2_Page_56_Image_0001.jpg",
+    "new_filename": "Page_042_Bands_Height_43.jpg",
+    "page": 42,
+    "type": "Bands",
+    "class": "Height 43",
+    "toc_entry": false
+  },
+  {
+    "original_filename": "2_Page_57_Image_0001.jpg",
+    "new_filename": "Page_043_Bands_Height_43.jpg",
+    "page": 43,
+    "type": "Bands",
+    "class": "Height 43",
+    "toc_entry": false
+  },
+  {
+    "original_filename": "2_Page_58_Image_0001.jpg",
+    "new_filename": "Page_044_Bands_Height_45.jpg",
+    "page": 44,
+    "type": "Bands",
+    "class": "Height 45",
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_59_Image_0001.jpg",
+    "new_filename": "Page_045_Bands_Height_46.jpg",
+    "page": 45,
+    "type": "Bands",
+    "class": "Height 46",
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_60_Image_0001.jpg",
+    "new_filename": "Page_046_Bands_Height_47.jpg",
+    "page": 46,
+    "type": "Bands",
+    "class": "Height 47",
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_61_Image_0001.jpg",
+    "new_filename": "Page_047_Bands_Height_49.jpg",
+    "page": 47,
+    "type": "Bands",
+    "class": "Height 49",
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_62_Image_0001.jpg",
+    "new_filename": "Page_048_Bands_Height_51.jpg",
+    "page": 48,
+    "type": "Bands",
+    "class": "Height 51",
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_63_Image_0001.jpg",
+    "new_filename": "Page_049_Bands_Height_53.jpg",
+    "page": 49,
+    "type": "Bands",
+    "class": "Height 53",
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_64_Image_0001.jpg",
+    "new_filename": "Page_050_Bands_Height_55.jpg",
+    "page": 50,
+    "type": "Bands",
+    "class": "Height 55",
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_65_Image_0001.jpg",
+    "new_filename": "Page_051_Bands_Height_57.jpg",
+    "page": 51,
+    "type": "Bands",
+    "class": "Height 57",
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_66_Image_0001.jpg",
+    "new_filename": "Page_052_Bands_Height_58.jpg",
+    "page": 52,
+    "type": "Bands",
+    "class": "Height 58",
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_67_Image_0001.jpg",
+    "new_filename": "Page_053_Bands_Height_59.jpg",
+    "page": 53,
+    "type": "Bands",
+    "class": "Height 59",
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_68_Image_0001.jpg",
+    "new_filename": "Page_054_Bands_Height_64.jpg",
+    "page": 54,
+    "type": "Bands",
+    "class": "Height 64",
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_69_Image_0001.jpg",
+    "new_filename": "Page_055_Bands_Height_65.jpg",
+    "page": 55,
+    "type": "Bands",
+    "class": "Height 65",
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_70_Image_0001.jpg",
+    "new_filename": "Page_056_Bands_Height_67.jpg",
+    "page": 56,
+    "type": "Bands",
+    "class": "Height 67",
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_71_Image_0001.jpg",
+    "new_filename": "Page_057_Bands_Height_68.jpg",
+    "page": 57,
+    "type": "Bands",
+    "class": "Height 68",
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_72_Image_0001.jpg",
+    "new_filename": "Page_058_Bands_Height_68.jpg",
+    "page": 58,
+    "type": "Bands",
+    "class": "Height 68",
+    "toc_entry": false
+  },
+  {
+    "original_filename": "2_Page_73_Image_0001.jpg",
+    "new_filename": "Page_059_Bands_Height_70.jpg",
+    "page": 59,
+    "type": "Bands",
+    "class": "Height 70",
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_75_Image_0001.jpg",
+    "new_filename": "Page_061_Birds.jpg",
+    "page": 61,
+    "type": "Birds",
+    "class": null,
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_77_Image_0001.jpg",
+    "new_filename": "Page_063_Corners_-_Frames.jpg",
+    "page": 63,
+    "type": "Corners / Frames",
+    "class": null,
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_78_Image_0001.jpg",
+    "new_filename": "Page_064_Corners_-_Frames_Height_70.jpg",
+    "page": 64,
+    "type": "Corners / Frames",
+    "class": "Height 70",
+    "toc_entry": false
+  },
+  {
+    "original_filename": "2_Page_79_Image_0001.jpg",
+    "new_filename": "Page_065_Corners_-_Frames_Height_70.jpg",
+    "page": 65,
+    "type": "Corners / Frames",
+    "class": "Height 70",
+    "toc_entry": false
+  },
+  {
+    "original_filename": "2_Page_80_Image_0001.jpg",
+    "new_filename": "Page_066_Corners_-_Frames_Height_70.jpg",
+    "page": 66,
+    "type": "Corners / Frames",
+    "class": "Height 70",
+    "toc_entry": false
+  },
+  {
+    "original_filename": "2_Page_81_Image_0001.jpg",
+    "new_filename": "Page_067_Corners_-_Frames_Height_70.jpg",
+    "page": 67,
+    "type": "Corners / Frames",
+    "class": "Height 70",
+    "toc_entry": false
+  },
+  {
+    "original_filename": "2_Page_82_Image_0001.jpg",
+    "new_filename": "Page_068_Corners_-_Frames_Height_70.jpg",
+    "page": 68,
+    "type": "Corners / Frames",
+    "class": "Height 70",
+    "toc_entry": false
+  },
+  {
+    "original_filename": "2_Page_83_Image_0001.jpg",
+    "new_filename": "Page_069_Corners_-_Frames_Height_70.jpg",
+    "page": 69,
+    "type": "Corners / Frames",
+    "class": "Height 70",
+    "toc_entry": false
+  },
+  {
+    "original_filename": "2_Page_84_Image_0001.jpg",
+    "new_filename": "Page_070_Corners_-_Frames_Height_70.jpg",
+    "page": 70,
+    "type": "Corners / Frames",
+    "class": "Height 70",
+    "toc_entry": false
+  },
+  {
+    "original_filename": "2_Page_85_Image_0001.jpg",
+    "new_filename": "Page_071_Corners_-_Frames_Height_70.jpg",
+    "page": 71,
+    "type": "Corners / Frames",
+    "class": "Height 70",
+    "toc_entry": false
+  },
+  {
+    "original_filename": "2_Page_87_Image_0001.jpg",
+    "new_filename": "Page_073_Medallions.jpg",
+    "page": 73,
+    "type": "Medallions",
+    "class": null,
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_89_Image_0001.jpg",
+    "new_filename": "Page_075_Alphabets.jpg",
+    "page": 75,
+    "type": "Alphabets",
+    "class": null,
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_90_Image_0001.jpg",
+    "new_filename": "Page_076_Alphabets_Height_70.jpg",
+    "page": 76,
+    "type": "Alphabets",
+    "class": "Height 70",
+    "toc_entry": false
+  },
+  {
+    "original_filename": "2_Page_91_Image_0001.jpg",
+    "new_filename": "Page_077_Alphabets_Height_70.jpg",
+    "page": 77,
+    "type": "Alphabets",
+    "class": "Height 70",
+    "toc_entry": false
+  },
+  {
+    "original_filename": "2_Page_93_Image_0001.jpg",
+    "new_filename": "Page_079_Proverbs.jpg",
+    "page": 79,
+    "type": "Proverbs",
+    "class": null,
+    "toc_entry": true
+  },
+  {
+    "original_filename": "2_Page_94_Image_0001.jpg",
+    "new_filename": "Page_080_Proverbs_Height_70.jpg",
+    "page": 80,
+    "type": "Proverbs",
+    "class": "Height 70",
+    "toc_entry": false
+  }
+]

@@ -1,0 +1,52 @@
+Bands - Height 1-4  - 1
+Bands - Height 5-6  - 2
+Bands - Height 7-8  - 3
+Bands - Height 9-10  - 4
+Bands - Height 11-12  - 5
+Bands - Height 13  - 6
+Bands - Height 14  - 7
+Bands - Height 15-16  - 8
+Bands - Height 17-18  - 9
+Bands - Height 19  - 10
+Bands - Height 20  - 11
+Bands - Height 21  - 12
+Bands - Height 22  - 14
+Bands - Height 23  - 15
+Bands - Height 24  - 18
+Bands - Height 25  - 19
+Bands - Height 26  - 20
+Bands - Height 27  - 21
+Bands - Height 28  - 22
+Bands - Height 29  - 23
+Bands - Height 30  - 24
+Bands - Height 31  - 26
+Bands - Height 32  - 29
+Bands - Height 32  - 30
+Bands - Height 33  - 31
+Bands - Height 35  - 32
+Bands - Height 36  - 34
+Bands - Height 38  - 35
+Bands - Height 39  - 36
+Bands - Height 40  - 38
+Bands - Height 41  - 39
+Bands - Height 43  - 40
+Bands - Height 45  - 44
+Bands - Height 46  - 45
+Bands - Height 47  - 46
+Bands - Height 49  - 47
+Bands - Height 51  - 48
+Bands - Height 53  - 49
+Bands - Height 55  - 50
+Bands - Height 57  - 51
+Bands - Height 58  - 52
+Bands - Height 59  - 53
+Bands - Height 64  - 54
+Bands - Height 65  - 55
+Bands - Height 67  - 56
+Bands - Height 68  - 57
+Bands - Height 70  - 59
+Birds  -  61
+Corners / Frames  -  63
+Medallions -  73
+Alphabets  -  75
+Proverbs  -  79
